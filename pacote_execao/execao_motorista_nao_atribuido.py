@@ -1,0 +1,2 @@
+class MotoristaNaoAtribuidoException(Exception):
+    pass
